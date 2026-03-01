@@ -1,0 +1,10 @@
+audio_file|text|speaker
+/home/wartorle/code/sound_tests/my_voice_dataset/001.wav|Привет! Как дела?|my_voice
+/home/wartorle/code/sound_tests/my_voice_dataset/002.wav|У меня всё отлично.|my_voice
+/home/wartorle/code/sound_tests/my_voice_dataset/003.wav|Сегодня хорошая погода.|my_voice
+/home/wartorle/code/sound_tests/my_voice_dataset/004.wav|Пойдём гулять вечером?|my_voice
+/home/wartorle/code/sound_tests/my_voice_dataset/005.wav|Я люблю слушать музыку.|my_voice
+/home/wartorle/code/sound_tests/my_voice_dataset/006.wav|Как прошёл твой день?|my_voice
+/home/wartorle/code/sound_tests/my_voice_dataset/007.wav|Завтра будет интересный день.|my_voice
+/home/wartorle/code/sound_tests/my_voice_dataset/008.wav|Нужно купить продукты.|my_voice
+/home/wartorle/code/sound_tests/my_voice_dataset/009.wav|Ты уже пообедал?|my_voice
